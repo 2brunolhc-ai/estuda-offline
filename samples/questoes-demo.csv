@@ -1,0 +1,3 @@
+discipline,subject,source,statement,alternativeA,alternativeB,alternativeC,alternativeD,alternativeE,correctAnswer,explanation,notes,tags
+Programação em C,Estruturas de repetição,Arquivo demo CSV,"Considerando a linguagem de programação C, qual estrutura executa uma repetição enquanto a condição for verdadeira?",for,while,switch,typedef,include,B,"A estrutura while repete o bloco enquanto a condição informada for verdadeira.","Questão de exemplo","C;while;repetição"
+Programação em C,Vetores,Arquivo demo CSV,"Considerando a linguagem de programação C, o primeiro índice de um vetor normalmente é:",-1,0,1,10,nulo,B,"Em C, vetores são indexados a partir de zero.","Questão de exemplo","C;vetor;índice"

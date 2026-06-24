@@ -1,0 +1,36 @@
+[
+  {
+    "discipline": "Programação em C",
+    "subject": "Tipos de dados",
+    "source": "Arquivo demo JSON",
+    "statement": "Considerando a linguagem de programação C, uma variável inteira deve ser declarada com qual tipo?",
+    "alternatives": {
+      "A": "float",
+      "B": "char",
+      "C": "int",
+      "D": "double",
+      "E": "void"
+    },
+    "correctAnswer": "C",
+    "explanation": "Em C, o tipo int armazena valores inteiros.",
+    "notes": "Questão de exemplo para testar importação.",
+    "tags": ["C", "int", "inteiro"]
+  },
+  {
+    "discipline": "Programação em C",
+    "subject": "Estruturas de seleção",
+    "source": "Arquivo demo JSON",
+    "statement": "Considerando a linguagem de programação C, qual comando é usado para interromper a execução de um case no switch?",
+    "alternatives": {
+      "A": "stop",
+      "B": "break",
+      "C": "exitcase",
+      "D": "returncase",
+      "E": "pause"
+    },
+    "correctAnswer": "B",
+    "explanation": "O comando break encerra o case atual e evita que a execução continue nos próximos casos.",
+    "notes": "",
+    "tags": ["C", "switch", "break"]
+  }
+]

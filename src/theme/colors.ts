@@ -1,0 +1,51 @@
+export const darkColors = {
+  background: '#070B14',
+  background2: '#0B1220',
+  surface: '#101827',
+  surface2: '#162033',
+  surface3: '#1E293B',
+  primary: '#6D5DFB',
+  primary2: '#2F80ED',
+  primarySoft: '#27215F',
+  success: '#22C55E',
+  successSoft: '#0F3D24',
+  danger: '#EF4444',
+  dangerSoft: '#42191C',
+  warning: '#F59E0B',
+  warningSoft: '#3D2A0A',
+  text: '#F8FAFC',
+  muted: '#94A3B8',
+  muted2: '#64748B',
+  border: '#243044',
+  cardBorder: '#2F3B52',
+  white: '#FFFFFF',
+  black: '#000000',
+};
+
+export const lightColors = {
+  background: '#F7F9FC',
+  background2: '#EEF3FA',
+  surface: '#FFFFFF',
+  surface2: '#F1F5F9',
+  surface3: '#E2E8F0',
+  primary: '#5547E8',
+  primary2: '#1864D8',
+  primarySoft: '#E9E7FF',
+  success: '#16A34A',
+  successSoft: '#DCFCE7',
+  danger: '#DC2626',
+  dangerSoft: '#FEE2E2',
+  warning: '#D97706',
+  warningSoft: '#FEF3C7',
+  text: '#0F172A',
+  muted: '#475569',
+  muted2: '#64748B',
+  border: '#D9E2EF',
+  cardBorder: '#CBD5E1',
+  white: '#FFFFFF',
+  black: '#000000',
+};
+
+export type ThemeColors = typeof darkColors;
+
+export const colors = darkColors;

@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Expo / React Native
+.expo/
+dist/
+build/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+/ios
+/android
+
+# Native secrets
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# TypeScript / coverage
+*.tsbuildinfo
+coverage/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS / editors
+.DS_Store
+.vscode/
+
+# Local data and imports
+backup/
+backups/
+temp/
+tmp/
+*.bak
+*.sqlite
+*.db
+*.pdf
+*.xlsx
+*.xls
+samples/private/
+samples/*extraidas*
+src/data/*extraidas*
