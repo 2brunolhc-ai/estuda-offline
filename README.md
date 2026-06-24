@@ -1,12 +1,29 @@
-# Estuda Offline - App Mobile de Estudos sem Internet
+<p align="center">
+  <img src="./assets/readme-preview.svg" alt="Preview visual do Estuda Offline" width="100%" />
+</p>
 
-![React Native](https://img.shields.io/badge/React%20Native-0.81-61DAFB?logo=react&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo%20SDK-54-000020?logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-local-003B57?logo=sqlite&logoColor=white)
-![Offline](https://img.shields.io/badge/Offline-first-2E7D32)
+<h1 align="center">Estuda Offline - App Mobile de Estudos sem Internet</h1>
+
+<p align="center">
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-0.81-61DAFB?style=for-the-badge&logo=react&logoColor=000" />
+  <img alt="Expo" src="https://img.shields.io/badge/Expo%20SDK-54-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-local-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img alt="Offline" src="https://img.shields.io/badge/Offline-first-16a34a?style=for-the-badge" />
+</p>
 
 Aplicativo mobile offline desenvolvido com React Native, Expo, TypeScript e SQLite, criado para estudantes consultarem, importarem e revisarem questões acadêmicas diretamente no celular, sem necessidade de internet, login ou backend.
+
+## Visão rápida
+
+| Item | Detalhe |
+| --- | --- |
+| Tipo | Aplicativo mobile offline |
+| Público | Estudantes e professores que precisam organizar questões |
+| Dados | SQLite local no aparelho |
+| Entrada | Importação JSON/CSV e cadastro manual |
+| Validação | `npm run typecheck` |
+| Execução | `npm install` e `npx expo start` |
 
 ## Sobre o projeto
 
@@ -23,22 +40,12 @@ Facilitar o estudo offline por meio de uma base local de questões que pode ser 
 
 ## Funcionalidades
 
-- Consulta offline de questões
-- Importação de arquivos JSON/CSV
-- Cadastro manual de questões
-- Busca offline por enunciado, disciplina, assunto e tags
-- Normalização de texto para melhorar a busca
-- Prevenção de questões duplicadas
-- Favoritos
-- Marcar para revisar depois
-- Histórico de buscas
-- Registro de acertos e erros
-- Modo aluno
-- Modo professor
-- Exportação dos dados em JSON
-- Tema claro/escuro
-- Banco SQLite local
-- Navegação mobile por abas e stack
+| Estudo | Organização | Dados |
+| --- | --- | --- |
+| Consulta offline de questões | Favoritos | Banco SQLite local |
+| Busca por enunciado, disciplina, assunto e tags | Marcar para revisar depois | Importação JSON/CSV |
+| Modo aluno e modo professor | Histórico de buscas | Exportação em JSON |
+| Registro de acertos e erros | Prevenção de duplicadas | Normalização de texto |
 
 ## Tecnologias utilizadas
 
@@ -147,9 +154,9 @@ Arquivos demonstrativos:
 - `samples/questoes-demo.json`
 - `samples/questoes-demo.csv`
 
-## Prints do app
+## Demonstração visual
 
-Ainda não há prints públicos adicionados ao repositório. Ao incluir imagens, use apenas dados fictícios e confira se não aparecem informações pessoais, institucionais ou privadas.
+O preview no topo é um mockup público com dados fictícios, criado para demonstrar a proposta do app sem expor bases reais de questões.
 
 ## Status do projeto
 
@@ -157,7 +164,7 @@ Projeto funcional em evolução, com foco em estudo offline, persistência local
 
 ## Próximas melhorias
 
-- Adicionar prints públicos com dados fictícios
+- Adicionar prints reais tratados com dados fictícios
 - Melhorar filtros por disciplina, assunto e tags
 - Criar fluxo visual para estatísticas de desempenho
 - Ampliar exportação/importação com validação mais detalhada
